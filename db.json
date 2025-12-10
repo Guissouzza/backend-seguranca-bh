@@ -1,0 +1,263 @@
+{
+  "aprovacaoModeradores": [
+    {
+      "idUsuario": "1765330603931",
+      "nome": "Claudio",
+      "email": "claudio@gmail.com",
+      "cpf": "12345678901",
+      "telefone": "33988888888",
+      "motivo": "Quero ajudar",
+      "status": "aprovado",
+      "id": 1
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Admin",
+      "email": "admin@teste.com",
+      "login": "admin",
+      "senha": "123",
+      "admin": true
+    },
+    {
+      "id": "1765327177994",
+      "nome": "Guilherme",
+      "email": "gui@gmail.com",
+      "login": "gui",
+      "senha": "1234",
+      "admin": false,
+      "endereco": {
+        "rua": "",
+        "numero": "",
+        "bairro": ""
+      }
+    },
+    {
+      "id": "1765330603931",
+      "nome": "Claudio",
+      "email": "claudio@gmail.com",
+      "login": "claudio",
+      "senha": "123",
+      "admin": true,
+      "endereco": {
+        "rua": "",
+        "numero": "",
+        "bairro": ""
+      }
+    }
+  ],
+  "noticias": [
+    {
+      "id": 1,
+      "titulo": "Novo batalhão da PM é inaugurado no Centro",
+      "resumo": "A nova unidade promete reduzir o tempo de resposta para ocorrências na região central de BH.",
+      "data": "09/12/2025",
+      "imagem": "https://source.unsplash.com/random/800x600/?police"
+    },
+    {
+      "id": 2,
+      "titulo": "Índice de assaltos cai 15% no último mês",
+      "resumo": "Dados da Secretaria de Segurança mostram melhora nos índices após implementação de novas câmeras.",
+      "data": "08/12/2025",
+      "imagem": "https://source.unsplash.com/random/800x600/?security"
+    },
+    {
+      "id": 3,
+      "titulo": "Projeto 'Vizinho Vigilante' chega ao bairro Savassi",
+      "resumo": "Moradores se organizam em grupos de WhatsApp para monitorar atividades suspeitas.",
+      "data": "05/12/2025",
+      "imagem": "https://source.unsplash.com/random/800x600/?neighborhood"
+    },
+    {
+      "titulo": "Teste",
+      "imagem": "https://picsum.photos/id/10/100/100",
+      "data": "10/12/2025",
+      "resumo": "testetesteteste",
+      "id": 4
+    }
+  ],
+  "posts": [
+    {
+      "id": "post1",
+      "userId": "1",
+      "title": "Bem-vindo ao Fórum",
+      "body": "Este é um espaço para discutirmos a segurança do nosso bairro.",
+      "tags": [
+        "aviso"
+      ],
+      "createdAt": "2025-12-09T10:00:00.000Z",
+      "approved": true
+    }
+  ],
+  "perguntas": [
+    {
+      "id": "1",
+      "pergunta": "O que é violência doméstica?",
+      "a": "Socos, tapas, chutes ou empurrões",
+      "b": "Manipulação emocional, podendo ocorrer agressão física ou verbal.",
+      "c": "Controle do dinheiro e documentos"
+    },
+    {
+      "id": "2",
+      "pergunta": "O que é homicídio?",
+      "a": "Socos, tapas, chutes ou empurrões",
+      "b": "Tentativa de assassinato",
+      "c": "Matar uma pessoa de forma intencional"
+    },
+    {
+      "id": "3",
+      "pergunta": "O que é roubo?",
+      "a": "Socos, tapas, chutes ou empurrões",
+      "b": "Subtrair um bem de outra pessoa por meio de ameaças",
+      "c": "Controle do dinheiro e documentos"
+    },
+    {
+      "id": "4",
+      "pergunta": "O que é estupro?",
+      "a": "Forçar relações sexuais (não consentidas) com outra pessoa",
+      "b": "Manipulação emocional",
+      "c": "Controle do dinheiro e documentos"
+    },
+    {
+      "id": "5",
+      "pergunta": "O que são agressões?",
+      "a": "Socos, tapas, chutes ou empurrões",
+      "b": "Manipulação emocional",
+      "c": "Todas as alternativas acima"
+    }
+  ],
+  "faq": [
+    {
+      "id": "1",
+      "pergunta": "Como faço para registrar uma denúncia?",
+      "resposta": "Acesse o mapa e clique no botão de adicionar (+). Você precisa estar logado."
+    },
+    {
+      "id": "2",
+      "pergunta": "Minha identidade será revelada?",
+      "resposta": "Não. As denúncias e postagens no fórum aparecem como anônimas para os outros usuários."
+    },
+    {
+      "id": "3",
+      "pergunta": "Como adicionar um contato de confiança?",
+      "resposta": "Vá até a página 'Contatos' no menu e clique em 'Adicionar Contato'."
+    }
+  ],
+  "sos": [
+    {
+      "nome": "Polícia Militar",
+      "numero": "190"
+    },
+    {
+      "nome": "SAMU",
+      "numero": "192"
+    },
+    {
+      "nome": "Bombeiros",
+      "numero": "193"
+    },
+    {
+      "nome": "Disque Denúncia",
+      "numero": "181"
+    }
+  ],
+  "pessoas_confianca": [
+    {
+      "userId": "1765327177994",
+      "nome": "Mae",
+      "telefone": "9999999999",
+      "relacao": "Pai/Mãe",
+      "id": 1
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": "1",
+      "regiao": "Centro-Sul",
+      "tipo": "Furto",
+      "descricao": "Furto de celular na Praça da Liberdade",
+      "data": "2025-12-01",
+      "lat": -19.932,
+      "lng": -43.938
+    },
+    {
+      "id": "2",
+      "regiao": "Pampulha",
+      "tipo": "Assalto",
+      "descricao": "Abordagem suspeita perto da Lagoa",
+      "data": "2025-12-05",
+      "lat": -19.858,
+      "lng": -43.978
+    },
+    {
+      "id": "3",
+      "regiao": "Barreiro",
+      "tipo": "Iluminação",
+      "descricao": "Rua inteira sem luz há 3 dias",
+      "data": "2025-12-08",
+      "lat": -19.975,
+      "lng": -44.015
+    },
+    {
+      "id": "4",
+      "regiao": "Centro-Sul",
+      "tipo": "Trânsito",
+      "descricao": "Batida entre dois carros na Afonso Pena",
+      "data": "2025-12-09",
+      "lat": -19.925,
+      "lng": -43.935
+    },
+    {
+      "id": "5",
+      "regiao": "Venda Nova",
+      "tipo": "Buraco",
+      "descricao": "Cratera na av. Vilarinho",
+      "data": "2025-12-10",
+      "lat": -19.825,
+      "lng": -43.955
+    },
+    {
+      "userId": "1765327177994",
+      "tipo": "Assalto",
+      "regiao": "Barreiro",
+      "descricao": "Assalto a mão armada",
+      "data": "2025-12-10",
+      "lat": -19.966627569602096,
+      "lng": -44.01512247157578,
+      "id": "3UEq1dD"
+    }
+  ],
+  "rankingViolencia": [
+    {
+      "id": "1",
+      "crime": "Violência doméstica",
+      "porcentagem": 28,
+      "ocorrencias": 3420
+    },
+    {
+      "id": "2",
+      "crime": "Homicídio",
+      "porcentagem": 22,
+      "ocorrencias": 2720
+    },
+    {
+      "id": "3",
+      "crime": "Roubo",
+      "porcentagem": 18,
+      "ocorrencias": 2160
+    },
+    {
+      "id": "4",
+      "crime": "Estupro",
+      "porcentagem": 14,
+      "ocorrencias": 1680
+    },
+    {
+      "id": "5",
+      "crime": "Agressões",
+      "porcentagem": 10,
+      "ocorrencias": 1220
+    }
+  ]
+}
